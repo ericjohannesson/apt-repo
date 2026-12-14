@@ -29,17 +29,17 @@ MD5sum: c86a1f0d6e83927ad4f0e1a1dda272b0
 Description: A basic proof assistant for natural deduction in first-order logic
 
 Package: nmm-ocaml
-Version: 12
+Version: 13
 Maintainer: Eric Johannesson <eric@ericjohannesson.com>
 Depends: libc6
 Architecture: amd64
 Homepage: https://github.com/ericjohannesson/nmm-ocaml
 Priority: 0
 Section: misc
-Filename: pool/main/n/nmm-ocaml/nmm-ocaml_12_amd64.deb
-Size: 1858206
-SHA256: fd3968eea47b380849e163187c518d37d24886ec473b48a5257d0a87174d3166
-SHA1: d0eb03dc879a75c7cedb6f8c9ee83a8b195aa8f8
-MD5sum: a5ee5abf784e4af04691f448be7c3b77
+Filename: pool/main/n/nmm-ocaml/nmm-ocaml_13_amd64.deb
+Size: 1877398
+SHA256: 93d5b2faa6029ddf660d33cafa85c3d482d0ae7fc11ddbe39f1d68bf0b77ba9d
+SHA1: 0003577194c4118b2a36a52e90a35d801d41012b
+MD5sum: 50237b2d845e6e83a08600016d9708aa
 Description: An implementation of no-markup-markup in OCaml
 

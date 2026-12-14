@@ -1,26 +1,26 @@
 Origin: Eric Johannesson
 Suite: stable
 Codename: ericjohannesson
-Date: Sun, 06 Dec 2026 22:20:09 UTC
+Date: Mon, 14 Dec 2026 14:38:32 UTC
 Architectures: amd64 arm64
 Components: main
 MD5Sum:
- 5bf84bdafdf9bc0deeb518a65f3985b8 1786 main/binary-amd64/Packages
- 643f7a73345a28feac03feb2d3505b22 830 main/binary-amd64/Packages.gz
+ 536527a7dd5b96da54f9423200069397 1786 main/binary-amd64/Packages
+ 2942ac090207dc272b7632842e87ceba 828 main/binary-amd64/Packages.gz
  54a52e1bf432fa6a5bfd708c08fe9a66 77 main/binary-amd64/Release
  b4bde0336851866a31df5d8bdb32f016 1240 main/binary-arm64/Packages
  3a1915682e4748f2fe4db7328a4c3787 663 main/binary-arm64/Packages.gz
  a8391efef854813c257d7639bfa274d5 77 main/binary-arm64/Release
 SHA1:
- 916044155c44ce17eda77224b9e57261bde92aba 1786 main/binary-amd64/Packages
- a5ede0b4ca2fa80941477b955df5ac1e1eb61a14 830 main/binary-amd64/Packages.gz
+ f60bd5f0650ad5fe7ac756c1639d17a621f3eccd 1786 main/binary-amd64/Packages
+ d5f7e7e082eefa479fe0317cb6d13a7f00181338 828 main/binary-amd64/Packages.gz
  e53834aa428c1a70fb21abdac4787fb5753a588d 77 main/binary-amd64/Release
  b800614756a66ab3649dc4dc3c437a1c997567cd 1240 main/binary-arm64/Packages
  128344d3e8cdc45201c83c95270c16797c7ee3c6 663 main/binary-arm64/Packages.gz
  0da4c119b3d5e57d6c2d3e351d68e63490a55dc8 77 main/binary-arm64/Release
 SHA256:
- becd0fc4cede920786d744393cfbf1b7ec0c0ec74ea1d407826b5dc2d49e86f7 1786 main/binary-amd64/Packages
- 19285a7187fe61ac7f61c8fa2020867a3b5d44b52291b08801ea41f07d80c7cf 830 main/binary-amd64/Packages.gz
+ 8b43d26873a65c528c77e9544a851c15333c8cf0c285f7c65ad51158d540c267 1786 main/binary-amd64/Packages
+ 265b67980a453370c0f45a8f39a7f14eac14648fee34dbbe52e223de12c02d6e 828 main/binary-amd64/Packages.gz
  9e75a16417b2ec85a6db141b0643f1310fe6a211cb18ced2dd3c423299a23e8e 77 main/binary-amd64/Release
  a9f2e450666d1f0d4b8d89675e4aa98de2b77e6e88daf1a7ccbd184446dda2c6 1240 main/binary-arm64/Packages
  8127a068b4a5cd57d07f09fb068b56b602a8cd525bce76f8df9fe03fb33d13aa 663 main/binary-arm64/Packages.gz
