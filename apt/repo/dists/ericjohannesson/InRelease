@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: Eric Johannesson
 Suite: stable
 Codename: ericjohannesson
-Date: Mon, 14 Dec 2026 14:38:32 UTC
+Date: Tue, 15 Dec 2026 09:53:43 UTC
 Architectures: amd64 arm64
 Components: main
 MD5Sum:
  536527a7dd5b96da54f9423200069397 1786 main/binary-amd64/Packages
  2942ac090207dc272b7632842e87ceba 828 main/binary-amd64/Packages.gz
  54a52e1bf432fa6a5bfd708c08fe9a66 77 main/binary-amd64/Release
- b4bde0336851866a31df5d8bdb32f016 1240 main/binary-arm64/Packages
- 3a1915682e4748f2fe4db7328a4c3787 663 main/binary-arm64/Packages.gz
+ ba9d92aeb88aee65004961fe295714a6 1242 main/binary-arm64/Packages
+ e63a66134a569eabf3e5323458310601 663 main/binary-arm64/Packages.gz
  a8391efef854813c257d7639bfa274d5 77 main/binary-arm64/Release
 SHA1:
  f60bd5f0650ad5fe7ac756c1639d17a621f3eccd 1786 main/binary-amd64/Packages
  d5f7e7e082eefa479fe0317cb6d13a7f00181338 828 main/binary-amd64/Packages.gz
  e53834aa428c1a70fb21abdac4787fb5753a588d 77 main/binary-amd64/Release
- b800614756a66ab3649dc4dc3c437a1c997567cd 1240 main/binary-arm64/Packages
- 128344d3e8cdc45201c83c95270c16797c7ee3c6 663 main/binary-arm64/Packages.gz
+ 32be11d98f16ac4a3dd6fe61254a981134fe5858 1242 main/binary-arm64/Packages
+ 2557f221d301d2dbfbf76e8b0c86e4bb6f10705a 663 main/binary-arm64/Packages.gz
  0da4c119b3d5e57d6c2d3e351d68e63490a55dc8 77 main/binary-arm64/Release
 SHA256:
  8b43d26873a65c528c77e9544a851c15333c8cf0c285f7c65ad51158d540c267 1786 main/binary-amd64/Packages
  265b67980a453370c0f45a8f39a7f14eac14648fee34dbbe52e223de12c02d6e 828 main/binary-amd64/Packages.gz
  9e75a16417b2ec85a6db141b0643f1310fe6a211cb18ced2dd3c423299a23e8e 77 main/binary-amd64/Release
- a9f2e450666d1f0d4b8d89675e4aa98de2b77e6e88daf1a7ccbd184446dda2c6 1240 main/binary-arm64/Packages
- 8127a068b4a5cd57d07f09fb068b56b602a8cd525bce76f8df9fe03fb33d13aa 663 main/binary-arm64/Packages.gz
+ 6ea0df8117baa66cefe9c37ef79064aa6381f89c21cb43bb47de2b191804f9c1 1242 main/binary-arm64/Packages
+ 27bd636f51f88915aa747c6f2e3e889f142921491e78fab2a5d3f23395838f41 663 main/binary-arm64/Packages.gz
  ba3c001bab96a1e5d531117d09dfb7ffa6e56a672e733bc36d66fd62d0151abb 77 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iI8EARYKADcWIQSN5oST+HpIfGrmFwNDGePJ/TaxmQUCax//aBkcZXJpY0Blcmlj
-am9oYW5uZXNzb24uY29tAAoJEEMZ48n9NrGZ2TEA/1wr4u44MiLm09xSg6LukBgr
-snw4TlMDrUawWSsqKDsfAP4hxjrSn7c1rIxmajOo4SqhNvELGt+XJqLxgraA93PH
-Aw==
-=m68T
+iI8EARYKADcWIQSN5oST+HpIfGrmFwNDGePJ/TaxmQUCayEOJxkcZXJpY0Blcmlj
+am9oYW5uZXNzb24uY29tAAoJEEMZ48n9NrGZV0AA/0T9JhqebEugPRNxOLvDC1Xn
+gsOlX+xXhpuxWwQL5yvgAQD0jes5UG/GVhoxHCc7q7Un4hD4RQCKcCcDgItO4wdG
+Bg==
+=gtIG
 -----END PGP SIGNATURE-----
